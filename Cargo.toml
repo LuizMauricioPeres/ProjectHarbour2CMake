@@ -1,0 +1,20 @@
+[package]
+name    = "cmaker"
+version = "0.1.0"
+edition = "2021"
+description = "Convert Harbour MKP/MKC/MKS project files to CMakeLists.txt"
+
+[[bin]]
+name = "cmaker"
+path = "src/main.rs"
+
+[lib]
+name = "cmaker"
+path = "src/lib.rs"
+
+[dependencies]
+anyhow = "1"
+clap   = { version = "4", features = ["derive"] }
+
+[dev-dependencies]
+tempfile = "3"
