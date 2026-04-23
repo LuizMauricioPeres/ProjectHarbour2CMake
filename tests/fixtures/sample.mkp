@@ -1,0 +1,33 @@
+# ============================================================
+# Sample MAKER project — used by integration tests
+# ============================================================
+
+inherit components/db.mkc
+
+# Project identity
+--projectname=MyHarbourApp
+--projecttype=exe
+--outputname=MyHarbourApp
+
+# Compiler & flags
+@HARBOUR = /usr/bin/hbcc
+
+# Include paths
+--includedir=./include
+--includedir=./extra/include
+
+# Libraries
+--lib=hbvm
+--lib=hbrtl
+--lib=gtcgi
+--lib=hbmacro
+
+[SOURCES]
+# Main module
+src/main.prg
+src/screen.prg
+
+# Scattered sources from external tree
+sources.mks
+
+[END]

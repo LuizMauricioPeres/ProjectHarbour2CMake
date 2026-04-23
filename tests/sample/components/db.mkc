@@ -1,0 +1,3 @@
+# DB component include paths
+INCLUDE = ./components/db/include
+SOURCES = components/db/dbtable.prg components/db/dbquery.prg

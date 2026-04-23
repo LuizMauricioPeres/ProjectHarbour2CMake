@@ -1,0 +1,8 @@
+# Sample Harbour project file
+PROJNAME     = MyHarbourApp
+INCLUDE      = ./include ./extra/include
+LIBS         = hbvm hbrtl gtcgi hbmacro
+SOURCES      = src/main.prg src/screen.prg
+MKCINC       = components/db.mkc
+SCATTERED    = sources.mks
+HARBOUR_EXE  = /usr/bin/hbcc

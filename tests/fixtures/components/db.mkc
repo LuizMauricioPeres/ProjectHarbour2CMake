@@ -1,0 +1,8 @@
+# ============================================================
+# DB component configuration — inherited by sample.mkp
+# ============================================================
+
+@DB_INC = ./db/include
+
+--includedir=@DB_INC
+--lib=hbsix

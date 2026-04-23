@@ -1,0 +1,4 @@
+# Scattered sources from external directories
+/home/barruga/lib/harbour/utils/strutils.prg
+/home/barruga/lib/harbour/utils/dateutils.prg
+/home/barruga/lib/harbour/report/report.prg
